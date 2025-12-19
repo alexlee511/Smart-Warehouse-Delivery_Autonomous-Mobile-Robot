@@ -1,0 +1,59 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/kuka/youbot/protos/Youbot.proto"
+
+WorldInfo {
+}
+Viewpoint {
+  orientation 0.13075931300660307 0.24836261981435231 -0.9598010268493116 1.003415524185123
+  position -1.900115597729715 2.698394550801846 1.1425603932100206
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+RectangleArena {
+  floorSize 10 10
+  wallHeight 0.5
+}
+Youbot {
+  hidden position_0_0 -3.5440887938123635e-09
+  hidden position_0_1 -3.728629864854891e-09
+  hidden position_0_2 7.193305399045337e-09
+  hidden position_0_3 7.01474067409172e-09
+  hidden position_1_0 -1.7459543045068475e-08
+  hidden translation_2 0 0 0.077
+  hidden rotation_2 0 0 1 0
+  hidden position_2_0 -4.301406271167707e-07
+  hidden translation_3 0.033 0 0.07
+  hidden rotation_3 0 0.9999999999999999 0 4.298152059869762e-07
+  hidden position_3_0 -3.942127939494224e-09
+  hidden translation_4 0 0 0.155
+  hidden rotation_4 0 -1 0 0
+  hidden position_4_0 -2.8285302401639813e-09
+  hidden translation_5 0 0 0.135
+  hidden rotation_5 0 -1 0 0
+  hidden position_5_0 4.2427329298364646e-11
+  hidden translation_6 0 0 0.081
+  hidden rotation_6 0 0 1 0
+  hidden position_6_0 4.825213591633344e-11
+  hidden position_6_1 -2.4211233334769594e-11
+  hidden translation_7 0 4.825213591633344e-11 0.09
+  hidden rotation_7 1 0 0 4.71239
+  hidden translation_8 0 2.4211233334769594e-11 0.09
+  hidden rotation_8 0 -0.7071067811865476 0.7071067811865476 3.14159
+  hidden translation_9 0.228 -0.158 -0.055
+  hidden rotation_9 0 1 0 0
+  hidden translation_10 0.228 0.158 -0.055
+  hidden rotation_10 0 1 0 0
+  hidden translation_11 -0.228 -0.158 -0.055
+  hidden rotation_11 0 1 0 0
+  hidden translation_12 -0.228 0.158 -0.055
+  hidden rotation_12 0 1 0 0
+  translation 0.0004398354088343574 8.509118956379455e-06 0.09887518668271103
+  rotation -0.019344875945381777 0.9998128702644118 1.5109475523061007e-05 0.004238332306467709
+  controller "my_controller"
+}
